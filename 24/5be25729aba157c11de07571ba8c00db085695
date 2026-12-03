@@ -1,0 +1,19 @@
+.github/workflows/update-archivebox-dev.yml
+  s_1cccbdc93e7585::t_7d474f091f4194 32-35,133-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "245be25729aba157c11de07571ba8c00db085695",
+  "prompts": {},
+  "sessions": {
+    "s_1cccbdc93e7585": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c67-b0ab-77c1-addc-8c01d1cdde40",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
