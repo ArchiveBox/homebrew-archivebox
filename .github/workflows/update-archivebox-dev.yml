@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     outputs:
       changed: ${{ steps.update.outputs.changed }}
       formula_version: ${{ steps.update.outputs.formula_version }}
@@ -122,7 +122,7 @@ jobs:
   publish:
     if: github.event_name == 'workflow_dispatch' && needs.update.outputs.changed == 'true'
     needs: update
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       contents: write
     steps:
