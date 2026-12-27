@@ -5,7 +5,7 @@ This repo is the Homebrew tap for ArchiveBox. Keep this repo on `main`.
 ## Shared Standards
 
 - Use `uv` and `uv run` for Python commands. Do not use system `python`, direct `.venv/bin/python`, or `pip` commands.
-- Prefer existing repo patterns, helper APIs, fixtures, scripts, and command surfaces.
+- Prefer existing repo patterns, helper APIs, fixtures, scripts, and CLI commands.
 - Keep edits focused and minimal. Do not add wrappers, shims, aliases, or extra abstraction layers unless the current code path requires them.
 - Do not weaken assertions, skip tests, xfail tests, or accept flaky behavior.
 - No mocks, monkeypatches, fakes, simulated package managers, fake binaries, fake install processes, or direct shortcuts around user-facing flows.
@@ -13,7 +13,7 @@ This repo is the Homebrew tap for ArchiveBox. Keep this repo on `main`.
 - Assertions must verify real correctness: formula content, installed paths, exit codes, ArchiveBox CLI output, DB state, filesystem contents, and side effects.
 - Start behavior fixes with a red failing test when a test is requested or practical.
 - Trace root causes from observed behavior. Do not paper over failures with retries, wider timeouts, broad fallbacks, or looser assertions.
-- Read `README.md` for the full formula build, install, verification, and publishing surface.
+- Read `README.md` for instructions on building, installing, verifying, and publishing `Formula/archivebox.rb`.
 
 ## Development Setup
 
