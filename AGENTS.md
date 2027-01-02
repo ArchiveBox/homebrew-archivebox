@@ -1,3 +1,4 @@
+<!-- This guide includes verbatim copies of shared rules from https://github.com/ArchiveBox/monorepo/blob/main/AGENTS.md -->
 # Homebrew ArchiveBox Agent Guide
 
 This repo is the Homebrew tap for ArchiveBox. Keep this repo on `main`.
